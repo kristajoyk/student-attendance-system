@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Rooms List</h2>
+
+<a href="{% url 'add_room' %}" class="btn btn-success mb-3">Add Room</a>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Room Number</th>
+            <th>Category</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for room in rooms %}
+        <tr>
+            <td>{{ room.room_number }}</td>
+            <td>{{ room.room_category }}</td>
+            <td>{{ room.room_status }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="3">No rooms available</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

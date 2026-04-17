@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Management</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <nav>
+        <a href="/rooms/">Rooms</a>
+        <a href="/guests/">Guests</a>
+        <a href="/payments/">Payments</a>
+        <a href="/reports/">Reports</a>
+    </nav>
+
+    {% block content %}
+    {% endblock %}
+
+</body>
+</html>
+

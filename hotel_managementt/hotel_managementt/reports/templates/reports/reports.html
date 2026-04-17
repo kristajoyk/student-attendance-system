@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% load humanize %}
+{% block content %}
+
+<table border="1">
+    <tr><th>Statistic</th><th>Value</th></tr>
+    <tr><td>Total Guests</td><td>{{ total_guests }}</td></tr>
+    <tr><td>Total Rooms</td><td>{{ total_rooms }}</td></tr>
+    <tr><td>Occupied Rooms</td><td>{{ occupied_rooms }}</td></tr>
+    <tr><td>Unoccupied Rooms</td><td>{{ unoccupied_rooms }}</td></tr>
+    <tr><td>Total Payments Made</td><td>{{ total_payments_made }}</td></tr>
+    <tr><td>Total Revenue</td><td>{{ total_revenue|intcomma }}</td></tr>
+</table>
+{% endblock %}
